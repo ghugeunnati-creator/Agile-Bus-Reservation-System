@@ -22,7 +22,7 @@ To develop a web-based application that allows passengers to search available bu
 
 ##Branch Strategy
 -main: stable code
--feature branches: Payment and Ticket features
+-feature branches: Ticket and Payment  UI features
 
 
 
