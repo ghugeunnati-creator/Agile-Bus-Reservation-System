@@ -1,4 +1,5 @@
 -feature branches:Feedback
+-feature branches:bus-search
 
 -feature branches:seat-selection
 -feature branches: login and registration
