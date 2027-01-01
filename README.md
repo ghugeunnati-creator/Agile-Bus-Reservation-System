@@ -17,7 +17,7 @@ To develop a web-based application that allows passengers to search available bu
 
 ##Branch Strategy
 -main: stable code
--feature branches: individual features
+-feature branches: Payment and Ticket features
 
 
 
