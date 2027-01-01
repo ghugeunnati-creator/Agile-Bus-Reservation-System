@@ -1,31 +1,23 @@
 # Agile-Bus-Reservation-System
 
-Project title: Online Bus Reservation
-System
+##Project Discription: 
+To develop a web-based application that allows passengers to search available buses, select seats, book tickets, make payments and cancel reservations.
+
+##Team Member-
+>Unati-Login and registration UI
+>Amruta-Bus search UI
+>Payal-Seat selection UI
+>Apoorva-Payment and ticket UI
+>Nikita- Feedback IU
+
+##Tools used-
+>GitHub
+>Agile Board
+>Markdown
+
+##Branch Strategy
+-main: stable code
+-feature branches: individual features
 
 
-Projectobjective: To develop a web-based application that allows passengers to search available buses, select seats, book tickets, make payments and cancel reservations.
 
-
-8. Tools used
-
-Jira - Sprint and task management
-
-Confluence - Documentation
-
-GitHub - Source code management
-
-Jenkins - CI/CD
-
-Selenium - Automation testing
-
-Postman – API testing
-
-Role
-Login and registration UI
-
-Bus search UI
-
-Seat selection UI
-
-Payment and ticketUI
