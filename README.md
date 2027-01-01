@@ -20,3 +20,12 @@ Jenkins - CI/CD
 Selenium - Automation testing
 
 Postman – API testing
+
+Role
+Login and registration UI
+
+Bus search UI
+
+Seat selection UI
+
+Payment and ticketUI
