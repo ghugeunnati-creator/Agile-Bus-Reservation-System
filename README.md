@@ -1,14 +1,1 @@
-# Agile Team Mini Project
-##Project Description
-This project is developed as a part of an Agile practical assignment to understand team collaboration and version control.
-##Team Members
--Ghuge Unnati
--Bosale Amruta
--Taware Payal
--Botre Apoorva
--Bhosale Nikita
-#Tools Used
--GitHub
--Agile Board
--Markdown
-##Branching Strategy
+-feature branches: login and registration
